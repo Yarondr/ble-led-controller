@@ -49,7 +49,10 @@ python main.py list-devices
 python main.py simple --color red
 python main.py simple --color green
 python main.py simple --color white
-python main.py simple --color off
+
+# Power control
+python main.py simple --power on
+python main.py simple --power off
 
 # Set custom RGB color
 python main.py simple --rgb 255 0 0 --brightness 200
@@ -138,7 +141,8 @@ python main.py simple
 ```
 
 Available commands in interactive mode:
-- `red`, `green`, `white`, `off` - Predefined colors
+- `red`, `green`, `white` - Predefined colors
+- `on`, `off` - Power control
 - `rgb <r> <g> <b> [brightness]` - Custom RGB color
 - `quit` - Exit
 
