@@ -21,6 +21,11 @@ A modular Python system for controlling SP614E LED strips via Bluetooth Low Ener
 ### Prerequisites
 
 ```bash
+pip install -r requirements.txt
+```
+
+Or install individually:
+```bash
 pip install bleak pyaudio numpy
 ```
 
